@@ -1,0 +1,1 @@
+from .estruturas import Stack, Queue, PriorityQueue

@@ -1,0 +1,14 @@
+*.pyc
+**/__pycache__
+*.py[cod]
+**__pycache__
+#env
+env/
+venv/
+ENV/
+.venv/
+.ENV/
+#IDE
+.vscode/
+.idea/
+*.sublime-project
